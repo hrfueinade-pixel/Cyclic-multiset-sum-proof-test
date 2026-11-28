@@ -8,3 +8,11 @@ rev = "v4.24.0"
 
 [[lean_lib]]
 name = "CyclicMultisetSum"
+
+[[lean_lib]]
+name = "CyclicSearch"
+precompileModules = true
+
+[[lean_lib]]
+name = "CyclicSearchFast"
+precompileModules = true
